@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/divyamanaswini05/Leetcode/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/divyamanaswini05/Leetcode/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/divyamanaswini05/Leetcode/tree/master/0072-edit-distance) |
 | [0344-reverse-string](https://github.com/divyamanaswini05/Leetcode/tree/master/0344-reverse-string) |
 | [0761-special-binary-string](https://github.com/divyamanaswini05/Leetcode/tree/master/0761-special-binary-string) |
@@ -45,6 +46,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/divyamanaswini05/Leetcode/tree/master/0009-palindrome-number) |
+| [0067-add-binary](https://github.com/divyamanaswini05/Leetcode/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/divyamanaswini05/Leetcode/tree/master/0268-missing-number) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/divyamanaswini05/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/divyamanaswini05/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -52,6 +54,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/divyamanaswini05/Leetcode/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/divyamanaswini05/Leetcode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/divyamanaswini05/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/divyamanaswini05/Leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -135,6 +138,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/divyamanaswini05/Leetcode/tree/master/0067-add-binary) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/divyamanaswini05/Leetcode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1929-concatenation-of-array](https://github.com/divyamanaswini05/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2460-apply-operations-to-an-array](https://github.com/divyamanaswini05/Leetcode/tree/master/2460-apply-operations-to-an-array) |
