@@ -67,6 +67,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/divyamanaswini05/Leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/divyamanaswini05/Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/divyamanaswini05/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/divyamanaswini05/Leetcode/tree/master/0016-3sum-closest) |
@@ -145,6 +146,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/divyamanaswini05/Leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/divyamanaswini05/Leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/divyamanaswini05/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/divyamanaswini05/Leetcode/tree/master/0349-intersection-of-two-arrays) |
