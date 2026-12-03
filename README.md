@@ -47,6 +47,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/divyamanaswini05/Leetcode/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/divyamanaswini05/Leetcode/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/divyamanaswini05/Leetcode/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/divyamanaswini05/Leetcode/tree/master/0268-missing-number) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/divyamanaswini05/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/divyamanaswini05/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -169,6 +170,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/divyamanaswini05/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/divyamanaswini05/Leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/divyamanaswini05/Leetcode/tree/master/0072-edit-distance) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/divyamanaswini05/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0322-coin-change](https://github.com/divyamanaswini05/Leetcode/tree/master/0322-coin-change) |
@@ -292,4 +294,8 @@
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/divyamanaswini05/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/divyamanaswini05/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
