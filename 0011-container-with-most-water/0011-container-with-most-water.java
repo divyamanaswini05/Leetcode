@@ -3,12 +3,12 @@ class Solution {
         int n = height.length;
         int left = 0;
         int right = n-1;
-        int maxarea = 0;
+        int Maxarea = 0;
         while(left<right){
             int h = Math.min(height[left],height[right]);
             int width = right-left;
             int area = h * width;
-            maxarea = Math.max(maxarea, area);
+            Maxarea = Math.max(Maxarea, area);
 
             if(height[left] < height[right]){
                 left++;
@@ -17,6 +17,6 @@ class Solution {
                 right--;
             }
         }
-        return maxarea;
+        return Maxarea;
     }
 }
