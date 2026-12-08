@@ -4,6 +4,7 @@
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/divyamanaswini05/Leetcode/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/divyamanaswini05/Leetcode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/divyamanaswini05/Leetcode/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/divyamanaswini05/Leetcode/tree/master/0072-edit-distance) |
@@ -227,6 +228,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/divyamanaswini05/Leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/divyamanaswini05/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0232-implement-queue-using-stacks](https://github.com/divyamanaswini05/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 ## Design
@@ -300,4 +302,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/divyamanaswini05/Leetcode/tree/master/0070-climbing-stairs) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/divyamanaswini05/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
