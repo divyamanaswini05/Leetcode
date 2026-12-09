@@ -27,6 +27,7 @@
 | [0075-sort-colors](https://github.com/divyamanaswini05/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/divyamanaswini05/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/divyamanaswini05/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/divyamanaswini05/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/divyamanaswini05/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/divyamanaswini05/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/divyamanaswini05/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -86,6 +87,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/divyamanaswini05/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/divyamanaswini05/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/divyamanaswini05/Leetcode/tree/master/0189-rotate-array) |
+| [0229-majority-element-ii](https://github.com/divyamanaswini05/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/divyamanaswini05/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/divyamanaswini05/Leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/divyamanaswini05/Leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -139,6 +141,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/divyamanaswini05/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/divyamanaswini05/Leetcode/tree/master/0229-majority-element-ii) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/divyamanaswini05/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2351-first-letter-to-appear-twice](https://github.com/divyamanaswini05/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/divyamanaswini05/Leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -155,6 +158,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/divyamanaswini05/Leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/divyamanaswini05/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/divyamanaswini05/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/divyamanaswini05/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/divyamanaswini05/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/divyamanaswini05/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -249,6 +253,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/divyamanaswini05/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/divyamanaswini05/Leetcode/tree/master/0229-majority-element-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
