@@ -18,6 +18,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/divyamanaswini05/Leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/divyamanaswini05/Leetcode/tree/master/0169-majority-element) |
 | [0761-special-binary-string](https://github.com/divyamanaswini05/Leetcode/tree/master/0761-special-binary-string) |
 ## Sorting
@@ -84,6 +85,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/divyamanaswini05/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/divyamanaswini05/Leetcode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/divyamanaswini05/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/divyamanaswini05/Leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/divyamanaswini05/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/divyamanaswini05/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/divyamanaswini05/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -198,6 +200,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/divyamanaswini05/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/divyamanaswini05/Leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/divyamanaswini05/Leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/divyamanaswini05/Leetcode/tree/master/0072-edit-distance) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/divyamanaswini05/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
